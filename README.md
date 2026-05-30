@@ -5,8 +5,8 @@ This service provides an endpoint to optimize truck loads by selecting the best 
 ## How to run
 
 ```bash
-git clone <your-repo>
-cd <folder>
+git clone git@github.com:ukasus/Teleport-Optimal-Truck-Load-Planner.git
+cd Teleport-Optimal-Truck-Load-Planner
 docker compose up --build
 # → Service will be available at http://localhost:8080
 ```
