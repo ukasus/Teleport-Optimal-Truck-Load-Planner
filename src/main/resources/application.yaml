@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: teleport
+  jackson:
+    property-naming-strategy: SNAKE_CASE
